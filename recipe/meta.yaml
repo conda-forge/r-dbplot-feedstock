@@ -3,7 +3,7 @@
 
 package:
   name: r-dbplot
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 75b79ba6843b2f9db48b38e77f0044ce94942182a2074b2a84302a19155c099c
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
